@@ -1,0 +1,17 @@
+{
+  "name": "rodas-no-tabuleiro",
+  "version": "1.0.0",
+  "description": "Jogo de lógica: uma roda por linha, coluna e região, sem rodas encostadas. Com ranking dos 9 tempos mais rápidos por nível.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "optionalDependencies": {
+    "mysql2": "^3.11.0"
+  },
+  "private": true,
+  "license": "AGPL-3.0"
+}
